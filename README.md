@@ -8,7 +8,7 @@ Hjort Gold gives [Mainsail](https://github.com/mainsail-crew/mainsail) a charcoa
 
 ## Install
 
-1. Download and extract the ZIP on your computer.
+1. Download and extract the ZIP on your computer. Keep both license files with your local copy.
 2. In Mainsail, open **Machine → Config Files** and select the `config` root. Open the file manager’s cog menu and enable **Show Hidden Files**.
 3. Open `.theme` or create it if it is missing. If you already have a theme, back it up first. Move old copies of `custom.css`, `sidebar-logo.*` and `favicon-16x16.*` or `favicon-32x32.*` out of the folder. Keep your existing `navi.json` and `default.json`.
 4. Upload the three files below directly into `config/.theme/`.
@@ -40,4 +40,4 @@ We checked the dashboard on Mainsail 2.8.0 and 2.19.0 on physical printers. The 
 
 ## Credits and permissions
 
-Created by [Hjort Creations](https://github.com/HjortCreations). See [LICENSE](LICENSE) for permissions covering the theme code and the Hjort Creations artwork.
+Created by [Hjort Creations](https://github.com/HjortCreations). The CSS in `custom.css` is licensed under the [GNU General Public License v3.0](LICENSE) (GPL-3.0-only). The logo and HC monogram have [separate artwork terms](ARTWORK.md).

@@ -1,6 +1,8 @@
-/* Hjort Creations | Hjort Gold
-   Mainsail 2.20 · HelixScreen / Herkules
-   The logo and favicon are local files in config/.theme. */
+/* Hjort Gold for Mainsail
+   Copyright (C) 2026 Hjort Creations
+   SPDX-License-Identifier: GPL-3.0-only
+   The logo and HC monogram are covered separately in ARTWORK.md.
+   This stylesheet comes without any warranty. See LICENSE for details. */
 
 #app.theme--dark {
     --hc-bg: #101113;
