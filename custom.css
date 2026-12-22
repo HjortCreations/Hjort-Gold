@@ -1,0 +1,184 @@
+/* Hjort Creations | Hjort Gold
+   Mainsail 2.20 · HelixScreen / Herkules
+   The logo and favicon are local files in config/.theme. */
+
+#app.theme--dark {
+    --hc-bg: #101113;
+    --hc-overlay: #151619;
+    --hc-card: #1b1c20;
+    --hc-raised: #27282d;
+    --hc-border: #4b4030;
+    --hc-line: rgba(200, 163, 95, .19);
+    --hc-ink: #f5f0e7;
+    --hc-muted: #b9b1a5;
+    --hc-gold: #c8a35f;
+    --hc-light: #dab979;
+    --hc-focus: #eacd91;
+
+    --v-primary-base: var(--hc-gold);
+    --v-primary-lighten1: var(--hc-light);
+    --v-primary-lighten2: var(--hc-focus);
+    --v-primary-darken1: #ab8645;
+    --v-primary-darken2: #896934;
+    --v-anchor-base: var(--hc-light);
+    --color-primary: var(--hc-gold) !important;
+    --v-btn-text-primary: var(--hc-bg) !important;
+    color-scheme: dark;
+    background: var(--hc-bg);
+    color: var(--hc-ink);
+    scrollbar-color: #796340 var(--hc-overlay);
+}
+
+#app.theme--dark #content {
+    background: var(--hc-bg) !important;
+}
+
+/* Top bar and navigation. Leave the emergency action in its own colour. */
+#app.theme--dark .topbar {
+    background-color: var(--hc-overlay);
+    box-shadow: inset 0 -1px var(--hc-border) !important;
+}
+#app.theme--dark .topbar .v-toolbar__title {
+    color: var(--hc-light);
+    font-weight: 500;
+    letter-spacing: .025em;
+}
+#app.theme--dark .topbar .v-app-bar__nav-icon,
+#app.theme--dark .nav-scrollbar .menu-item-icon .v-icon {
+    color: var(--hc-light);
+}
+#app.theme--dark .nav-scrollbar .menu-item-icon,
+#app.theme--dark .nav-scrollbar .menu-item-title {
+    opacity: 1;
+}
+#app.theme--dark .nav-scrollbar .menu-item-title {
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: .055em;
+    color: var(--hc-ink);
+}
+#app.theme--dark .v-navigation-drawer:has(.nav-scrollbar) {
+    background: var(--hc-card);
+    box-shadow: inset -1px 0 var(--hc-border);
+}
+#app.theme--dark .v-navigation-drawer__image {
+    background: var(--hc-card);
+    overflow: hidden;
+}
+#app.theme--dark .v-navigation-drawer__image > .v-image {
+    visibility: hidden;
+}
+#app.theme--dark .nav-scrollbar .active-nav-item {
+    background: linear-gradient(90deg, #c8a35f11, #c8a35f24);
+    border-right-color: var(--hc-gold);
+}
+#app.theme--dark .nav-scrollbar .active-nav-item::before { opacity: 0; }
+#app.theme--dark .nav-scrollbar .active-nav-item .menu-item-title,
+#app.theme--dark .nav-scrollbar .v-list-item:hover .menu-item-title {
+    color: var(--hc-focus);
+}
+#app .sidebar-logo .nav-logo { max-width: 46%; object-fit: contain; }
+#app .v-navigation-drawer--mini-variant .sidebar-logo .nav-logo { max-width: 88%; }
+#app.theme--light .nav-logo[src*="sidebar-logo.png"] { filter: brightness(0); }
+
+/* Keep flat panels, slim borders and 4px corners like the touchscreen. */
+#app.theme--dark .v-card.theme--dark,
+#app.theme--dark .v-menu__content > .v-list.theme--dark,
+#app.theme--dark .v-expansion-panel,
+#app.theme--dark .v-data-table.theme--dark,
+#app.theme--dark .v-tabs-bar.theme--dark,
+#app.theme--dark .v-tabs-items.theme--dark {
+    background-color: var(--hc-card);
+    color: var(--hc-ink);
+}
+#app.theme--dark .v-card.panel,
+#app.theme--dark .v-dialog > .v-card {
+    border: 1px solid var(--hc-border);
+    border-radius: 4px;
+    box-shadow: none;
+}
+#app.theme--dark .panel-toolbar:not(.primary):not(.orange):not(.error):not(.warning) {
+    background: var(--hc-card);
+    color: var(--hc-ink);
+    box-shadow: inset 0 -1px var(--hc-line) !important;
+}
+#app.theme--dark .panel-toolbar:not(.primary):not(.orange):not(.error):not(.warning)
+    .v-toolbar__title > .v-icon {
+    color: var(--hc-light);
+}
+#app.theme--dark .panel-toolbar .subheading {
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: .025em;
+}
+#app.theme--dark .v-divider,
+#app.theme--dark .v-data-table.theme--dark tr > :is(th, td) {
+    border-color: var(--hc-line);
+}
+#app.theme--dark .v-data-table.theme--dark thead th,
+#app.theme--dark .panel-toolbar .btn-collapsible {
+    color: var(--hc-muted);
+}
+#app.theme--dark .v-data-table.theme--dark tbody tr:hover:not(.v-data-table__expanded__content) {
+    background-color: var(--hc-raised);
+}
+
+/* Use dark lettering only on filled primary controls. */
+#app.theme--dark .primary--text { color: var(--hc-light) !important; }
+#app.theme--dark :is(.v-btn,.v-badge__badge,.v-chip,.panel-toolbar).primary:not(.v-btn--disabled) {
+    color: var(--hc-bg) !important;
+}
+#app.theme--dark .v-btn.v-btn--has-bg:not(.v-btn--disabled) {
+    box-shadow: none;
+}
+#app.theme--dark .v-btn.v-btn--has-bg:not(.v-btn--disabled,.primary,.error,.warning,.success,.info,[style*="background-color"]) {
+    background-color: var(--hc-raised);
+    color: var(--hc-ink);
+}
+#app.theme--dark .panel .v-btn.v-btn--has-bg:not(.primary,.error,.warning,.success,.info,.v-btn--disabled,[style*="background-color"]) {
+    box-shadow: inset 0 0 0 1px #c8a35f52;
+}
+#app.theme--dark .v-btn.v-btn--has-bg:not(.v-btn--disabled,.primary):hover {
+    box-shadow: inset 0 0 0 1px var(--hc-gold);
+}
+#app.theme--dark .v-text-field--outlined:not(.v-input--is-focused,.error--text,.v-input--is-disabled) fieldset {
+    border-color: #695b43;
+}
+#app.theme--dark .v-input.theme--dark input,
+#app.theme--dark .v-input.theme--dark textarea {
+    color: var(--hc-ink);
+    caret-color: var(--hc-focus);
+}
+#app.theme--dark :is(button,a,[role="tab"],[role="button"]):focus-visible {
+    outline: 2px solid var(--hc-focus);
+    outline-offset: -2px;
+}
+#app.theme--dark ::selection { background: var(--hc-light); color: var(--hc-bg); }
+
+/* HC signature. Keep the compact menu free of decorative elements. */
+#app.theme--dark .v-navigation-drawer:not(.v-navigation-drawer--mini-variant) .v-navigation-drawer__image::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    height: min(230px, 30vh);
+    background: url("./favicon-32x32.svg") no-repeat center 65% / 80% auto;
+    opacity: .10;
+    pointer-events: none;
+}
+@media (max-width: 599px) {
+    #app.theme--dark .topbar .v-toolbar__title {
+        font-size: 16px;
+        letter-spacing: 0;
+    }
+}
+@media (min-width: 386px) and (max-width: 599px) {
+    #app.theme--dark .topbar .v-toolbar__title::before {
+        content: "";
+        display: inline-block;
+        vertical-align: middle;
+        width: 21px;
+        height: 26px;
+        margin: 0 6px 2px 0;
+        background: url("./favicon-32x32.svg") center / contain no-repeat;
+    }
+}
