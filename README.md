@@ -4,7 +4,7 @@ Hjort Gold gives [Mainsail](https://github.com/mainsail-crew/mainsail) a charcoa
 
 ![Hjort Gold on the Mainsail dashboard, with gold controls and a two-colour temperature plot](screenshot.png)
 
-[Download the theme ZIP](https://github.com/HjortCreations/Hjort-Gold/releases/latest/download/Hjort-Gold.zip) · [See the mobile layout](screenshots/mobile.png)
+[Download Hjort Gold 1.0.1 (ZIP)](https://github.com/HjortCreations/Hjort-Gold/releases/download/v1.0.1/Hjort-Gold.zip) · [See the mobile layout](screenshots/mobile.png)
 
 ## Install
 
